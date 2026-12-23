@@ -1404,7 +1404,7 @@ namespace f2pro
                     {
                         const double ph = i / 100.0;
                         const int cycle = (int) std::floor ((ph + offset) * 4.0);
-                        if (shape == random && cycle != lastCycle) { held = rnd.nextFloat() * 2.0f - 1.0f; lastCycle = cycle; }
+                        if (shape == LfoShape::random && cycle != lastCycle) { held = rnd.nextFloat() * 2.0f - 1.0f; lastCycle = cycle; }
                         const float v = Engine::shapeValue (shape, ph + offset, steps, held);
                         const juce::Point<float> pt (6.0f + (float) ph * 200.0f, 58.0f - v * 48.0f);
                         if (i == 0) path.startNewSubPath (pt); else path.lineTo (pt);
